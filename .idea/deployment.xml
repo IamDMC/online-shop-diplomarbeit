@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" serverName="lukas-diplomarbeit">
+    <serverData>
+      <paths name="lukas-diplomarbeit">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="online-shop-diplomarbeit" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="online-shop">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>
