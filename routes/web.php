@@ -1,5 +1,7 @@
 <?php
 
+// DMC WORK
+
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -14,7 +16,7 @@ Route::get('admin', ['middleware' => ['auth', 'admin'], function() {
     return view('user.admin');
 }]);
 
-/*-------------------Simple_Main---R_outes-------------------------------------*/
+/*-------------------Simple_Main---Routes-------------------------------------*/
 Route::get('/', [
     'uses' => 'ShopController@indexHome',
     'as'   => 'home'
@@ -194,7 +196,7 @@ Route::get('/produkte/{id}',[
 /*---------------------------------------------------------------------*/
 
 
-
+// PARTNER WORK
 /*-------------------------------------------------Backend Routen --------------*/
 
 Route::group(['prefix' => 'admin'], function() {
